@@ -1,0 +1,30 @@
+---
+---
+
+// Cayman, with a light-blue palette instead of its green and blue.
+
+@import "{{ site.theme }}";
+
+$deep: #1e78c8;
+$light: #5ab4ec;
+$link: #15609f;
+
+.page-header {
+  background-color: $deep;
+  background-image: linear-gradient(120deg, $deep, $light);
+}
+
+.main-content {
+  h1, h2, h3, h4, h5, h6 {
+    color: $deep;
+  }
+}
+
+a {
+  color: $link;
+}
+
+.site-footer-owner,
+.site-footer-credits {
+  color: $deep;
+}

@@ -1,0 +1,143 @@
+Mental Rotation Preparation
+===========================
+
+- Home page: <https://thiago-rissi.github.io/Mental-Rotation-Preparation>
+- GitHub repository: <https://github.com/thiago-rissi/Mental-Rotation-Preparation>
+- Run the experiment in your browser: <https://thiago-rissi.github.io/Mental-Rotation-Preparation/experiment/>
+
+The aim of this project was to replicate, in a shorter form, an experiment by [Cooper and Shepard (1973)](#references), "The time required to prepare for a rotated stimulus", on the mental rotation of letters and digits.
+
+In each trial, a letter or a digit is displayed inside a circle, tilted by some angle, and the participant must indicate whether it is printed normally or as a mirror image, while the response time is recorded. When nothing is known in advance about the character, the response time increases with the angle between the character and its upright position, a pattern first shown by [Shepard and Metzler (1971)](#references) with three-dimensional objects. This is usually taken as evidence that participants rotate a mental image of the character back to upright before comparing it with the normal version stored in memory.
+
+[Cooper and Shepard (1973)](#references) asked whether this rotation can be carried out before the character appears. In some trials, participants were first shown which character was coming and then, for a variable duration, an arrow indicating its orientation. With one second of orientation information, the response time no longer depended on the angle. Our experiment intends to replicate their results, but on a smaller scale, with a ten-minute session.
+
+**Table of Contents**
+
+- [The original experiment](#the-original-experiment)
+- [Design](#design)
+- [Differences from the original study](#differences-from-the-original-study)
+- [Stimuli and trial structure](#stimuli-and-trial-structure)
+- [Participants and procedure](#participants-and-procedure)
+- [Analysis](#analysis)
+- [Results](#results)
+- [Discussion and conclusions](#discussion-and-conclusions)
+- [Running the experiment](#running-the-experiment)
+- [Source code](#source-code)
+- [Data files](#data-files)
+- [References](#references)
+
+
+## The original experiment
+
+Cooper and Shepard (1973) tested eight participants on six asymmetric characters (G, J, R, 2, 5 and 7), each shown in its normal or mirror-image version at six orientations, from 0 to 300 degrees in steps of 60.
+
+Before each test character, participants received one of several kinds of advance information. In condition N, they saw only a blank field for 2000 ms. In the B conditions, they saw the outline of the upcoming character, upright and normal, for 2000 ms, followed by an arrow indicating its orientation for 100, 400, 700 or 1000 ms. The test character appeared as soon as the arrow was removed. In condition C, they saw the outline of the character already rotated to the test orientation for 2000 ms, then a blank field for 1000 ms.
+
+In condition N, the mean response time went from about 570 ms for upright characters to about 1070 ms for characters turned by 180 degrees. The curves of the B conditions became flatter as the arrow duration increased, such that with 1000 ms of orientation information, the response time was about 400 ms at all orientations, close to condition C. This indicates that the time needed to perform the mental rotation for any target angle is no longer than 1000 ms, and this allows the participant to have a mental image of the normal character, already rotated, which helps classify the character shown afterwards.
+
+
+## Design
+
+In order to shorten the experiment, which took up to six one-hour sessions per participant in the original work, we designed three conditions for our experiment, presented in separate blocks. Every participant does all three:
+
+Condition | What is shown before the character
+--------- | ----------------------------------
+N         | the empty circle, for 1000 ms
+B-400     | the outline of the character for 2000 ms, then the arrow for 400 ms
+B-1000    | the outline of the character for 2000 ms, then the arrow for 1000 ms
+
+Each condition is crossed with the angular departure of the character from upright, of 0, 60, 120 or 180 degrees, and with its version (normal or mirror image). For 60 and 120 degrees, half of the characters are turned clockwise and half counterclockwise. Each of the 24 combinations is repeated six times, which gives 144 trials per participant, in six blocks of 24 trials.
+
+The program draws a random number for each participant when it starts, and this number sets, independently and with equal probability, the order of the conditions and the response keys (J for normal and F for mirror image, or the reverse).
+
+Each participant first completes six practice trials, and the session lasts about ten minutes.
+
+
+## Differences from the original study
+
+In summary, we present the main differences between our experiment and the original one, simplified to provide a shorter session for the participants:
+
+- we kept three of the six conditions (N, B-400 and B-1000) and dropped B-100, B-700 and C;
+- we analyse four angular departures instead of six orientations, and present 60 and 120 degrees in both directions, each in half of the trials, considering that the original results were symmetric around 180 degrees;
+- the blank field of condition N lasts 1000 ms instead of 2000 ms;
+- trials with errors are not repeated, and are excluded from the analysis of response times;
+- the response keys are assigned at random to each participant.
+
+
+## Stimuli and trial structure
+
+The characters are G, J, R, 2, 5 and 7, as in the original study. They are drawn in near-black on a light background, inside a circular frame. The mirror-image version is obtained by flipping the character horizontally before rotating it and the rotation is done around the centre of the visible character, so that it stays centred in the frame at every angle. The arrow crosses the circle through its centre and points to where the top of the character will be.
+
+After the character appears, the participant has 3000 ms to respond. A wrong answer is followed by the word "Error" for 400 ms, and a missing answer by "Too slow". The next trial starts 500 ms later.
+
+![Successive screens of a trial in each condition](website/figures/trial-sequences.png)
+
+
+## Participants and procedure
+
+We analysed twelve sessions, all of which were run with the browser version of the experiment, on screens refreshing at 60 Hz (eight sessions) or 144 Hz (four sessions).
+
+Each session followed the design described above, i.e. six practice trials, then six blocks of 24 trials. The random number drawn at the start of each session set the order of the conditions and the response keys, such that seven sessions used F for normal and J for mirror image, and five the reverse.
+
+
+## Analysis
+
+We aimed to reproduce the analysis of Cooper and Shepard (1973) using the setup in [data_analysis.ipynb](https://github.com/thiago-rissi/Mental-Rotation-Preparation/blob/main/data_analysis.ipynb). Its figures and tables are in the folder [analysis](https://github.com/thiago-rissi/Mental-Rotation-Preparation/tree/main/analysis).
+
+We used the 1728 main trials and computed response times only on correct trials (1491 trials).
+
+We ran a repeated-measures analysis of variance with condition, angular departure and version as factors. To measure the cost of the angle, we fitted a line to the response times of each participant in each condition, and compared the slopes with paired t-tests (Holm correction).
+
+
+## Results
+
+![Mean response time by orientation](analysis/rt_by_orientation.png)
+
+The figure above is the equivalent of Figure 2 of Cooper and Shepard (1973) and shows the response time as a function of the angle, for each condition. As they did, we tested whether the effect of the angle depends on the advance information, through the interaction between condition and angle in an analysis of variance.
+
+Mean response times (ms):
+
+Condition | 0°  | 60° | 120° | 180° | Slope (ms/degree)
+--------- | --- | --- | ---- | ---- | -----------------
+N         | 855 | 917 | 1038 | 1182 | 1.84
+B-400     | 710 | 748 | 830  | 964  | 1.41
+B-1000    | 699 | 738 | 842  | 954  | 1.45
+
+In all three conditions, the response time increased with the angle (F(3, 33) = 34.9, p < .001), and it was longer in condition N than in the two B conditions (F(2, 22) = 22.7, p < .001). However, the advance information did not change the effect of the angle as it did in the original study: the interaction between condition and angle was not significant (F(6, 66) = 0.58, p = .75). When we compared the slopes, the cost of the angle was somewhat lower in B-400 and B-1000 than in N (1.41 and 1.45 against 1.84 ms per degree), but neither difference was significant (p = .42 for both, after Holm correction). Finally, as in the original study, mirror-image characters were classified more slowly than normal ones, by 96 ms (p = .006).
+
+
+## Discussion and conclusions
+
+In our shorter experiment, we replicated the effect of the angle, as the response time increases with the departure from upright, and we also replicated the cost of mirror-image characters (96 ms, against 50 to 100 ms in the original study).
+
+In the original study, 1000 ms of orientation information made the response time independent of the angle. In our data, however, the B-1000 curve still rises by 255 ms from 0 to 180 degrees, and its slope is no lower than in B-400. Advance information did make the responses faster, by about 190 ms, but it reduced the cost of the angle only partly.
+
+We conclude this experiment by proposing some possible reasons for this mismatch regarding the angle effect, which could be the object of future investigation:
+
+- our participants had only six practice trials, while those of the original study were tested for several hours, and this is probably the main cause;
+- the sessions were run online, without control of the setting;
+- our participants made more errors (14%, against 4 to 9% in the original study);
+
+
+## Running the experiment
+
+The simplest way is to open <https://thiago-rissi.github.io/Mental-Rotation-Preparation/experiment/> in Chrome, Edge or Firefox, on a computer with a keyboard, and click Start. When the experiment is over, the browser downloads a `.zip` file containing the results.
+
+The experiment also runs as a program on Windows, macOS and Linux, either downloaded ready to use from the [Releases page](https://github.com/thiago-rissi/Mental-Rotation-Preparation/releases) or built from the source code. The [README of the experiment](https://github.com/thiago-rissi/Mental-Rotation-Preparation/blob/main/experiment/README.md) explains how to install and run it in each case.
+
+
+## Source code
+
+The experiment is written in [Go](https://go.dev) with the [goxpyriment](https://chrplr.github.io/goxpyriment/) library. It needs no installation and runs on Windows, macOS and Linux, and in a web browser. The source code is in the folder [experiment](https://github.com/thiago-rissi/Mental-Rotation-Preparation/tree/main/experiment), whose README describes each file. The files of this site are in [website](https://github.com/thiago-rissi/Mental-Rotation-Preparation/tree/main/website), and the start page of the browser version in [webapp](https://github.com/thiago-rissi/Mental-Rotation-Preparation/tree/main/webapp).
+
+
+## Data files
+
+Each session produces a CSV file named `Mental-Rotation-Preparation_sub-<number>_date-<date>.csv`, with one line per trial, and a text file describing the computer and the screen. The files of all participants are stored in the folder [experiment/data](https://github.com/thiago-rissi/Mental-Rotation-Preparation/tree/main/experiment/data). The columns of the CSV file are described in the [README of the experiment](https://github.com/thiago-rissi/Mental-Rotation-Preparation/blob/main/experiment/README.md#data-files).
+
+
+## References
+
+Cooper, L. A., & Shepard, R. N. (1973). The time required to prepare for a rotated stimulus. *Memory & Cognition, 1*(3), 246-250. <https://doi.org/10.3758/BF03198104>
+
+Shepard, R. N., & Metzler, J. (1971). Mental rotation of three-dimensional objects. *Science, 171*(3972), 701-703. <https://doi.org/10.1126/science.171.3972.701>

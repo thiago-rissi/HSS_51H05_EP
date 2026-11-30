@@ -1,0 +1,61 @@
+# --EXPERIMENT INFO
+# e mainfile: Mental-Rotation-Preparation
+# e cmdline: js -s=606333
+# e start_time: 20261130-171814
+# e hostname: js
+# e os: js/wasm
+# e program: mental-rotation-preparation (devel) (commit 2a1f5853c991, 2026-11-26T11:09:10Z)
+# e framework: goxpyriment v0.30.0 --- see http://chrplr.github.io/goxpyriment
+# e framework_author: Christophe Pallier <christophe@pallier.org>
+# --SUBJECT INFO
+# s id: 606333
+# #
+# --SYSTEM INFO
+# sys sdl_version: 3.4.0
+# sys video_driver: emscripten
+# sys renderer: opengles2
+# sys physical_resolution: 1024x768 px
+# sys logical_resolution: 1024x768 px
+# sys display_transform: shift=(0, 0) px magnification=1
+# sys fullscreen: false
+# sys vsync: 0
+# sys vblank_backend: not requested (set GOXPY_VBLANK=on to anchor onsets on kernel vblanks)
+# sys refresh_nominal_hz: 60.0000
+# sys refresh_measured_hz: 60.2410
+# sys audio_driver: emscripten
+# sys audio_device: Web Audio (browser)
+# sys audio_format: SDL_AUDIO_F32LE
+# sys audio_sample_rate_hz: 44100
+# sys audio_channels: 2
+# sys audio_buffer_frames: 2048
+# sys sched_policy: n/a
+# sys sched_realtime: false
+# sys sched_nice: 0
+# sys sched_realtime_available: 0
+# sys sched_fidelity: scheduling is not observable on js; the host runtime decides when this code runs
+# --HOST INFO
+# host kernel: wasm
+# --DISPLAY INFO
+# d id: 1
+# d name: 1
+# d native_resolution: 1920x1080
+# d pixel_density: 1.00
+# d content_scale: 1.00
+# d refresh_rate_hz: 0.0000
+# d bits_per_pixel: 32
+# d bits_per_channel: 8
+# d pixel_format: SDL_PIXELFORMAT_ABGR8888
+# d bounds: 0,0 1920x1080
+# e seed: 606333
+# e key_mapping: F=normal;J=backward
+# e condition order (Latin-square row): B1000,N,B400
+# e block order: B1000,N,B400,B400,N,B1000
+# e quick: false, lang: en
+# e config: {Conditions:[N B400 B1000] Departures:[0 60 120 180] Characters:[G J R 2 5 7] Repetitions:6 BlocksPerCondition:2 PracticePerCondition:2 QuickTrialsPerBlock:6 Timing:{WarningMs:1000 IdentityMs:2000 CombinedCueMs:2000 CombinedBlankMs:1000 TimeoutMs:3000 FeedbackMs:400 ITIMs:500}}
+# e frame duration: nominal 16.6667 ms, measured 16.6672 ms; using the measured 16.6672 ms (59.998 Hz)
+# e stimuli: draw area height 768 px, text 28 pt, glyph ink height 62 px (font 82.5 pt), aperture diameter 166 px, outline band +-2 px; outline hollow: true (interior covered 0.00 over >= 233 px)
+# e debrief question: Before the character appeared, did you try to prepare for it?
+# e If so, how?
+# e debrief answer: ""
+# e end_time: 20261130-172948.658
+# e duration: 00:11:34.642

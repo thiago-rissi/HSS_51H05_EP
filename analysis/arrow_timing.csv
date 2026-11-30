@@ -1,0 +1,5 @@
+,cue_ms_planned,cue_ms_planned,cue_ms_planned,arrow_ms_measured,arrow_ms_measured,arrow_ms_measured,deviation_ms,deviation_ms,deviation_ms
+,mean,std,max,mean,std,max,mean,std,max
+condition,,,,,,,,,
+B-400,400.0,0.0,400.0,401.1677256944444,1.42339037919401,406.104,1.1677256944444447,1.4233903791940297,6.103999999999985
+B-1000,1000.0,0.0,1000.0,1000.2995555555556,0.5720044424002243,1004.577,0.2995555555555563,0.5720044424002332,4.576999999999998

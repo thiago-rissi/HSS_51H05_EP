@@ -1,0 +1,28 @@
+# --EXPERIMENT INFO
+# e mainfile: Mental-Rotation-Preparation
+# e cmdline: js -s=637360
+# e start_time: 20261129-093839
+# e hostname: js
+# e os: js/wasm
+# e program: mental-rotation-preparation (devel) (commit 2a1f5853c991, 2026-11-26T11:09:10Z)
+# e framework: goxpyriment v0.30.0 --- see http://chrplr.github.io/goxpyriment
+# --SUBJECT INFO
+# s id: 637360
+# #
+# --SYSTEM INFO
+# sys video_driver: emscripten
+# sys physical_resolution: 1024x768 px
+# sys refresh_nominal_hz: 60.0000
+# sys refresh_measured_hz: 144.0456
+# --DISPLAY INFO
+# d native_resolution: 1920x1080
+# d bounds: 0,0 1920x1080
+# e seed: 637360
+# e key_mapping: J=normal;F=backward
+# e condition order (Latin-square row): B1000,B400,N
+# e block order: B1000,B400,N,N,B400,B1000
+# e quick: false, lang: en
+# e config: {Conditions:[N B400 B1000] Departures:[0 60 120 180] Characters:[G J R 2 5 7] Repetitions:6 BlocksPerCondition:2 PracticePerCondition:2 QuickTrialsPerBlock:6 Timing:{WarningMs:1000 IdentityMs:2000 CombinedCueMs:2000 CombinedBlankMs:1000 TimeoutMs:3000 FeedbackMs:400 ITIMs:500}}
+# e frame duration: nominal 16.6667 ms, measured 6.9422 ms; using the measured 6.9422 ms (144.000 Hz)
+# e end_time: 20261129-095029.608
+# e duration: 00:11:50.609
