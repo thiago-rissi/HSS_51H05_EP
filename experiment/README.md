@@ -1,7 +1,7 @@
 Mental Rotation Preparation: the experiment
 ===========================================
 
-This folder holds the program of the experiment described in the [report](https://thiago-rissi.github.io/Mental-Rotation-Preparation/). It is written in [Go](https://go.dev) with the [goxpyriment](https://chrplr.github.io/goxpyriment/) library, and runs in a web browser or as a program on Windows, macOS and Linux.
+This folder holds the program of the experiment described in the [report](https://thiago-rissi.github.io/HSS_51H05_EP/). It is written in [Go](https://go.dev) with the [goxpyriment](https://chrplr.github.io/goxpyriment/) library, and runs in a web browser or as a program on Windows, macOS and Linux.
 
 - [Running the experiment](#running-the-experiment)
 - [Options](#options)
@@ -17,11 +17,11 @@ Each session draws a random six-digit number, which sets the order of the condit
 
 ### In a web browser
 
-Open <https://thiago-rissi.github.io/Mental-Rotation-Preparation/experiment/> in Chrome, Edge or Firefox, on a computer with a keyboard, and click Start. Keep the tab in front until the end screen. The results are then downloaded as a `.zip` file.
+Open <https://thiago-rissi.github.io/HSS_51H05_EP/experiment/> in Chrome, Edge or Firefox, on a computer with a keyboard, and click Start. Keep the tab in front until the end screen. The results are then downloaded as a `.zip` file.
 
 ### With a prebuilt program
 
-Download the file for your system from the [Releases page](https://github.com/thiago-rissi/Mental-Rotation-Preparation/releases):
+Download the file for your system from the [Releases page](https://github.com/thiago-rissi/HSS_51H05_EP/releases):
 
 System                    | File
 ------------------------- | -----------------------------------------
@@ -51,8 +51,8 @@ The program starts at once, in full screen. The last screen shows where the data
 
 Install Go 1.25.7 or later from <https://go.dev/dl/>. Nothing else is needed. Then type:
 
-    git clone https://github.com/thiago-rissi/Mental-Rotation-Preparation
-    cd Mental-Rotation-Preparation/experiment
+    git clone https://github.com/thiago-rissi/HSS_51H05_EP
+    cd HSS_51H05_EP/experiment
     go run . -s 1 -w
 
 `go build .` makes an executable in this folder instead.

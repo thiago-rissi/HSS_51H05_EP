@@ -1,9 +1,9 @@
 Mental Rotation Preparation
 ===========================
 
-- Home page: <https://thiago-rissi.github.io/Mental-Rotation-Preparation>
-- GitHub repository: <https://github.com/thiago-rissi/Mental-Rotation-Preparation>
-- Run the experiment in your browser: <https://thiago-rissi.github.io/Mental-Rotation-Preparation/experiment/>
+- Home page: <https://thiago-rissi.github.io/HSS_51H05_EP>
+- GitHub repository: <https://github.com/thiago-rissi/HSS_51H05_EP>
+- Run the experiment in your browser: <https://thiago-rissi.github.io/HSS_51H05_EP/experiment/>
 
 The aim of this project was to replicate, in a shorter form, an experiment by [Cooper and Shepard (1973)](#references), "The time required to prepare for a rotated stimulus", on the mental rotation of letters and digits.
 
@@ -82,7 +82,7 @@ Each session followed the design described above, i.e. six practice trials, then
 
 ## Analysis
 
-We aimed to reproduce the analysis of Cooper and Shepard (1973) using the setup in [data_analysis.ipynb](https://github.com/thiago-rissi/Mental-Rotation-Preparation/blob/main/data_analysis.ipynb). Its figures and tables are in the folder [analysis](https://github.com/thiago-rissi/Mental-Rotation-Preparation/tree/main/analysis).
+We aimed to reproduce the analysis of Cooper and Shepard (1973) using the setup in [data_analysis.ipynb](https://github.com/thiago-rissi/HSS_51H05_EP/blob/main/data_analysis.ipynb). Its figures and tables are in the folder [analysis](https://github.com/thiago-rissi/HSS_51H05_EP/tree/main/analysis).
 
 We used the 1728 main trials and computed response times only on correct trials (1491 trials).
 
@@ -121,19 +121,19 @@ We conclude this experiment by proposing some possible reasons for this mismatch
 
 ## Running the experiment
 
-The simplest way is to open <https://thiago-rissi.github.io/Mental-Rotation-Preparation/experiment/> in Chrome, Edge or Firefox, on a computer with a keyboard, and click Start. When the experiment is over, the browser downloads a `.zip` file containing the results.
+The simplest way is to open <https://thiago-rissi.github.io/HSS_51H05_EP/experiment/> in Chrome, Edge or Firefox, on a computer with a keyboard, and click Start. When the experiment is over, the browser downloads a `.zip` file containing the results.
 
-The experiment also runs as a program on Windows, macOS and Linux, either downloaded ready to use from the [Releases page](https://github.com/thiago-rissi/Mental-Rotation-Preparation/releases) or built from the source code. The [README of the experiment](https://github.com/thiago-rissi/Mental-Rotation-Preparation/blob/main/experiment/README.md) explains how to install and run it in each case.
+The experiment also runs as a program on Windows, macOS and Linux, either downloaded ready to use from the [Releases page](https://github.com/thiago-rissi/HSS_51H05_EP/releases) or built from the source code. The [README of the experiment](https://github.com/thiago-rissi/HSS_51H05_EP/blob/main/experiment/README.md) explains how to install and run it in each case.
 
 
 ## Source code
 
-The experiment is written in [Go](https://go.dev) with the [goxpyriment](https://chrplr.github.io/goxpyriment/) library. It needs no installation and runs on Windows, macOS and Linux, and in a web browser. The source code is in the folder [experiment](https://github.com/thiago-rissi/Mental-Rotation-Preparation/tree/main/experiment), whose README describes each file. The files of this site are in [website](https://github.com/thiago-rissi/Mental-Rotation-Preparation/tree/main/website), and the start page of the browser version in [webapp](https://github.com/thiago-rissi/Mental-Rotation-Preparation/tree/main/webapp).
+The experiment is written in [Go](https://go.dev) with the [goxpyriment](https://chrplr.github.io/goxpyriment/) library. It needs no installation and runs on Windows, macOS and Linux, and in a web browser. The source code is in the folder [experiment](https://github.com/thiago-rissi/HSS_51H05_EP/tree/main/experiment), whose README describes each file. The files of this site are in [website](https://github.com/thiago-rissi/HSS_51H05_EP/tree/main/website), and the start page of the browser version in [webapp](https://github.com/thiago-rissi/HSS_51H05_EP/tree/main/webapp).
 
 
 ## Data files
 
-Each session produces a CSV file named `Mental-Rotation-Preparation_sub-<number>_date-<date>.csv`, with one line per trial, and a text file describing the computer and the screen. The files of all participants are stored in the folder [experiment/data](https://github.com/thiago-rissi/Mental-Rotation-Preparation/tree/main/experiment/data). The columns of the CSV file are described in the [README of the experiment](https://github.com/thiago-rissi/Mental-Rotation-Preparation/blob/main/experiment/README.md#data-files).
+Each session produces a CSV file named `Mental-Rotation-Preparation_sub-<number>_date-<date>.csv`, with one line per trial, and a text file describing the computer and the screen. The files of all participants are stored in the folder [experiment/data](https://github.com/thiago-rissi/HSS_51H05_EP/tree/main/experiment/data). The columns of the CSV file are described in the [README of the experiment](https://github.com/thiago-rissi/HSS_51H05_EP/blob/main/experiment/README.md#data-files).
 
 
 ## References
